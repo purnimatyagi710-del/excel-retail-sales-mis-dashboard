@@ -43,7 +43,7 @@ MBA – Business Analytics
 [LinkedIn](https://www.linkedin.com/in/purnima-tyagi-b89562382/)
 
 ## Note
-Dashboard screenshots and the project workbook will be added to this repository.
+Dashboard preview and project workbook are included in this repository.
 ## Dashboard Preview
 
 ![Retail Sales MIS Dashboard](dashboard_preview.png)
