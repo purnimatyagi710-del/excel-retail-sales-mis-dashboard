@@ -44,3 +44,14 @@ MBA – Business Analytics
 
 ## Note
 Dashboard screenshots and the project workbook will be added to this repository.
+## Dashboard Preview
+
+![Retail Sales MIS Dashboard](dashboard_preview.png)
+
+## Project Workbook
+
+[Download Excel Dashboard](Retail_Sales_MIS_Dashboard.xlsx)
+
+## Dataset
+
+Based on the Sample Superstore dataset (2014–2017).
